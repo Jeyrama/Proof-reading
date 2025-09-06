@@ -19,3 +19,5 @@ function proofread(str) {
     .replace(/ie/g, "ei")
     .replace(/(^|\. )(.)/g, (_, a, b) => a + b.toUpperCase())
 }
+
+// or
